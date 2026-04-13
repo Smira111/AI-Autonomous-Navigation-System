@@ -1,0 +1,20 @@
+# AI-Based Autonomous Navigation System
+# Requirements File
+# Install with: pip install -r requirements.txt
+
+# Core scientific computing
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Computer vision (for real camera integration)
+opencv-python>=4.8.0
+
+# 2D simulation
+pygame>=2.5.0
+
+# Jupyter notebook support
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Utilities
+Pillow>=9.0.0

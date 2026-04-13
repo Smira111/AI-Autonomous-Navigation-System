@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model weights (too large for git)
+models/*.weights
+models/*.pt
+models/*.pth
+models/*.onnx
+
+# Large data files
+data/*.mp4
+data/*.avi
+
+# Logs (optional — keep outputs/ for demo)
+outputs/navigation_log.txt
